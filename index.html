@@ -1,0 +1,402 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <!-- <link rel="icon" href="/assets/icon.webp" /> -->
+    <script
+      src="https://kit.fontawesome.com/20635d8785.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <header class="site-header">
+      <div class="continer nav-wrapper">
+        <a href="#home" class="brand-logo">PORTFOLIO</a>
+        <!-- Nav links -->
+        <nav class="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+        </nav>
+        <a href="#contact" class="btn-talk-nav">Let's Talk</a>
+        <button type="button" class="nav-toggle" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, welcome to my portfolio</p>
+          <h1 class="hero-headline">
+            I’m <span class="text-blue">MAKARA</span>
+          </h1>
+          <h2 class="hero-role">Junior Frontend Developer</h2>
+          <p class="hero-bio">
+            I turn ideas into thoughtful digital products - with clean code,
+            polished interfaces, and experiences people enjoy using.
+          </p>
+
+          <div class="hero-action">
+            <a href="#projects" class="btn-primary">View my Project</a>
+            <a href="#contact" class="btn-secondary">Let's Talk</a>
+          </div>
+        </div>
+
+        <!-- hero img -->
+        <div class="hero-visual">
+          <img src="assets/photo.png" alt="profile" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About me section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrapper">
+          <img src="assets/frontend.png" />
+        </div>
+
+        <div class="about-content">
+          <h2 class="about-title">About Me</h2>
+          <p class="about-desc-1">
+            I’m Makara Sarou, a web and software developer who enjoys turning
+            complex challenges into simple, useful digital experiences.
+          </p>
+          <p class="about-desc-2">
+            From the first sketch to the final line of code, i care about
+            thoughtful design, clean structure, accessibility, and how a product
+            feels in real life.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-items">
+              <span class="bullet-dot">•</span>
+              <span>Thoughtful design</span>
+            </div>
+            <div class="highlight-items">
+              <span class="bullet-dot">•</span>
+              <span>Maintainable code</span>
+            </div>
+            <div class="highlight-items">
+              <span class="bullet-dot">•</span>
+              <span>Constant learning</span>
+            </div>
+            <div class="highlight-items">
+              <span class="bullet-dot">•</span>
+              <span>Real-world impact</span>
+            </div>
+          </div>
+          <div class="about-divider"></div>
+          <a href="#services" class="about-link">Learn More!</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills and Technologies section -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & technologies.</h2>
+        <p class="section-subtitle">
+          The tools I use to shape ideas into fast, responsive, and reliable
+          digital experiences.
+        </p>
+
+        <!-- skills-grid -->
+        <div class="skills-grid">
+          <!-- frontend -->
+          <div class="skill-card light">
+            <div class="skill-icon-wrap">
+              <i class="fa-brands fa-web-awesome"></i>
+            </div>
+            <h3 class="skill-tittle">FRONTEND</h3>
+            <p>HTML, CSS, JavaScript,</p>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-card light">
+            <div class="skill-icon-wrap">
+              <i class="fa-solid fa-fill"></i>
+            </div>
+            <h3 class="skill-tittle">TOOLS</h3>
+            <p>Git, GitHub</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Portfolio Section -->
+    <section class="project-section" id="projects">
+      <div class="continer">
+        <h2 class="section-title">Projects Portfolio</h2>
+        <p class="section-subtitle">
+          A curated list of design prototypes, operational systems, and
+          side-projects.
+        </p>
+
+        <div class="project-grid">
+          <!-- project1 -->
+          <article class="project-card">
+            <div class="project-thumbnail">
+              <img src="assets/portfolio1.png" alt="portfolio1" />
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <h3 class="project-name">My Portfolio</h3>
+                <p class="project-summary">A personal portfolio website.</p>
+                <div class="project-status">
+                  <span class="status-label">Status:</span>
+                  <span class="status-badge">In Progress</span>
+                </div>
+                <span class="project-tech">HTML, CSS, JavaScript</span>
+              </div>
+              <button
+                type="button"
+                class="project-action-btn"
+                aria-label="View TaskFlow project details"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- project 2 -->
+
+          <article class="project-card">
+            <div class="project-thumbnail">
+              <img
+                src="assets/portfolio2.png"
+                alt="SiemReap Tourism Website Preview"
+              />
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <h3 class="project-name">SiemReap Tourism</h3>
+
+                <p class="project-summary">
+                  A modern travel guide website showcasing Siem Reap's top
+                  destinations and cultural heritage.
+                </p>
+
+                <div class="project-status">
+                  <span class="status-label">Status:</span>
+                  <span class="status-badge">In Progress</span>
+                </div>
+
+                <span class="project-tech"> HTML, CSS, JavaScript </span>
+              </div>
+
+              <button
+                type="button"
+                class="project-action-btn"
+                aria-label="View SiemReap Tourism project details"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="projects-divider"></div>
+      </div>
+    </section>
+
+    <!-- Services / How I can help? Section -->
+    <section class="services-section" id="services">
+      <div class="container services-grid">
+        <div class="services-left">
+          <div class="services-icon-warp">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h2 class="services-title">How I can help?</h2>
+        </div>
+
+        <div class="services-list">
+          <div class="service-item">
+            <h3 class="service-item-title">Web Development</h3>
+            <p class="service-item-desc">
+              Custom websites and front-end experiences built with clean,
+              organized, and scalable code.
+            </p>
+          </div>
+          <div class="service-item">
+            <h3 class="service-item-title">Responsive Interfaces</h3>
+            <p class="service-item-desc">
+              Thoughtfully designed layouts that adapt beautifully across
+              phones, tablets, and desktops.
+            </p>
+          </div>
+          <div class="service-item">
+            <h3 class="service-item-title">Interactive Experiences</h3>
+            <p class="service-item-desc">
+              Micro-interactions, UI behaviors, and smooth details that make
+              digital products memorable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Let's Talk / Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card-box">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <h2 class="contact-title">Let's Talk.</h2>
+              <p class="contact-desc">
+                Have a project in mind or just want to say hello? Reach out, I
+                usually reply within a day or two.
+              </p>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label">Email</span>
+                    <a
+                      href="https://mail.google.com/mail/?view=cm&to=saroumakara06@gmail.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      saroumakara06@gmail.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-phone"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label">Availability</span>
+                    <a href="tel:+855964211914">096 4211 914</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-details">
+                <div class="contact-item">
+                  <div class="contact-detail-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div>
+                    <span class="detail-label">Location</span>
+                    <span class="detail-value"
+                      >DangKor, PhnomPenh, Cambodia</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- form -->
+            <div class="contact-form-wrap">
+              <form id="portfoliocontactForm" class="contact-form">
+                <div class="form-group">
+                  <label class="contactName">Your Name</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    class="form-control"
+                    placeholder="makara"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="contactName">Your Email</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    class="form-control"
+                    placeholder="makara@gmail.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="contactSubject">Subject</label>
+                  <input
+                    type="text"
+                    id="contactSubject"
+                    class="form-control"
+                    placeholder="Project inquiry"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="contactMessage">Message</label>
+                  <textarea
+                    id="contactMessage"
+                    class="form-control"
+                    rows="4"
+                    placeholder="Tell me about your project..."
+                    required
+                  ></textarea>
+                </div>
+
+                <!-- button -->
+                <button type="submit" class="btn-form-submit">
+                  Send Message
+                </button>
+                <p class="form-status succes">
+                  Thank you! Your message has been received.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gaint watermark /brand section -->
+    <section class="brand-watermark-section" aria-hidden="turn">
+      <div class="container">
+        <p class="watermark-text">PORTFOLIO</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="side-footer">
+      <div class="container">
+        <p class="footer-text">© 2026 Makara Sarou. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JS file -->
+    <script src="main.js"></script>
+  </body>
+</html>
